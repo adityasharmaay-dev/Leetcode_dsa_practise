@@ -194,6 +194,7 @@
 | [0002-add-two-numbers](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0002-add-two-numbers) |
 | [0044-wildcard-matching](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0044-wildcard-matching) |
 | [0143-reorder-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0143-reorder-list) |
+| [0206-reverse-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
@@ -258,6 +259,7 @@
 | [0086-partition-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0092-reverse-linked-list-ii) |
 | [0143-reorder-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0143-reorder-list) |
+| [0206-reverse-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0206-reverse-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0707-design-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0707-design-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
