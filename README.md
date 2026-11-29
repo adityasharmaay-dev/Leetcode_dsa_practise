@@ -259,6 +259,7 @@
 | [0092-reverse-linked-list-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0092-reverse-linked-list-ii) |
 | [0143-reorder-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0143-reorder-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0707-design-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0707-design-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Heap (Priority Queue)
 |  |
@@ -482,4 +483,8 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0127-word-ladder) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
