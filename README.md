@@ -257,6 +257,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0023-merge-k-sorted-lists) |
 | [0086-partition-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0092-reverse-linked-list-ii) |
@@ -284,6 +285,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0086-partition-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0142-linked-list-cycle-ii) |
