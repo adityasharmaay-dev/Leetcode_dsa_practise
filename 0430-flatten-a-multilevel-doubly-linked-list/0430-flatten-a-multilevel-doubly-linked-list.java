@@ -26,7 +26,7 @@ class Solution {
                 if(fwd != null) fwd.prev = temp;
                 curr = fwd;
             }
-        }
+        } 
         return head;
     }
 }
