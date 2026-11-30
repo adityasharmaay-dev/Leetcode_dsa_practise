@@ -223,6 +223,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0148-sort-list) |
 | [0274-h-index](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0274-h-index) |
 | [0368-largest-divisible-subset](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -242,6 +243,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0023-merge-k-sorted-lists) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0148-sort-list) |
 ## Backtracking
 |  |
 | ------- |
@@ -264,6 +266,7 @@
 | [0141-linked-list-cycle](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0206-reverse-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0707-design-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0707-design-linked-list) |
@@ -278,6 +281,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -290,6 +294,7 @@
 | [0141-linked-list-cycle](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0148-sort-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0345-reverse-vowels-of-a-string) |
 | [0876-middle-of-the-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0876-middle-of-the-linked-list) |
 | [1048-longest-string-chain](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1048-longest-string-chain) |
