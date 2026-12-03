@@ -112,6 +112,7 @@
 | [0673-number-of-longest-increasing-subsequence](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0746-min-cost-climbing-stairs) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1048-longest-string-chain](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1143-longest-common-subsequence) |
@@ -285,6 +286,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0023-merge-k-sorted-lists) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1631-path-with-minimum-effort) |
 ## Merge Sort
 |  |
@@ -346,6 +348,7 @@
 | [0547-number-of-provinces](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0802-find-eventual-safe-states) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0938-range-sum-of-bst) |
@@ -429,6 +432,7 @@
 | [0547-number-of-provinces](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0802-find-eventual-safe-states) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0994-rotting-oranges) |
@@ -487,6 +491,7 @@
 | [0207-course-schedule](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0547-number-of-provinces) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1971-find-if-path-exists-in-graph) |
 ## Matrix
@@ -541,4 +546,8 @@
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
