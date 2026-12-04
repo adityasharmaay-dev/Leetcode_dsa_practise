@@ -156,6 +156,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3884-first-matching-character-from-both-ends) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -313,6 +314,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
