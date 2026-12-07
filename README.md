@@ -181,6 +181,7 @@
 | [0002-add-two-numbers](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0029-divide-two-integers) |
 | [0070-climbing-stairs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0070-climbing-stairs) |
+| [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
 | [0368-largest-divisible-subset](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -552,4 +553,24 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
