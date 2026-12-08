@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0004-median-of-two-sorted-arrays) |
+| [0045-jump-game-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0055-jump-game) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0084-largest-rectangle-in-histogram) |
@@ -97,6 +98,7 @@
 | [0022-generate-parentheses](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0072-edit-distance) |
@@ -199,6 +201,7 @@
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0402-remove-k-digits](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0402-remove-k-digits) |
