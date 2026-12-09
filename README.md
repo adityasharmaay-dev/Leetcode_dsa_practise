@@ -7,6 +7,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0004-median-of-two-sorted-arrays) |
 | [0045-jump-game-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0057-insert-interval) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0084-largest-rectangle-in-histogram) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
