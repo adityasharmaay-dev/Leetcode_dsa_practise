@@ -26,6 +26,7 @@
 | [0312-burst-balloons](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0322-coin-change) |
 | [0368-largest-divisible-subset](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0368-largest-divisible-subset) |
+| [0435-non-overlapping-intervals](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -112,6 +113,7 @@
 | [0312-burst-balloons](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0312-burst-balloons) |
 | [0322-coin-change](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0322-coin-change) |
 | [0368-largest-divisible-subset](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0368-largest-divisible-subset) |
+| [0435-non-overlapping-intervals](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0518-coin-change-ii) |
@@ -205,6 +207,7 @@
 | [0055-jump-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0402-remove-k-digits](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0402-remove-k-digits) |
+| [0435-non-overlapping-intervals](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0455-assign-cookies) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0860-lemonade-change](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0860-lemonade-change) |
@@ -248,6 +251,7 @@
 | [0148-sort-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0148-sort-list) |
 | [0274-h-index](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0274-h-index) |
 | [0368-largest-divisible-subset](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0368-largest-divisible-subset) |
+| [0435-non-overlapping-intervals](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0853-car-fleet](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0853-car-fleet) |
