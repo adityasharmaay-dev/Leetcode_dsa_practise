@@ -158,6 +158,7 @@
 | [0257-binary-tree-paths](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0257-binary-tree-paths) |
 | [0345-reverse-vowels-of-a-string](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0345-reverse-vowels-of-a-string) |
 | [0402-remove-k-digits](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0402-remove-k-digits) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0516-longest-palindromic-subsequence](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0678-valid-parenthesis-string) |
@@ -197,6 +198,7 @@
 | [0070-climbing-stairs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
 | [0368-largest-divisible-subset](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0368-largest-divisible-subset) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0509-fibonacci-number) |
@@ -499,6 +501,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0029-divide-two-integers) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Memoization
 |  |
 | ------- |
