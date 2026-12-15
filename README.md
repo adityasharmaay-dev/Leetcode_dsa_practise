@@ -57,6 +57,7 @@
 | [1631-path-with-minimum-effort](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1631-path-with-minimum-effort) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2574-left-and-right-sum-differences) |
@@ -388,6 +389,7 @@
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1631-path-with-minimum-effort](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1992-find-all-groups-of-farmland) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -471,6 +473,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1992-find-all-groups-of-farmland) |
 ## DP on Trees
 |  |
 | ------- |
@@ -539,6 +542,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1463-cherry-pickup-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1992-find-all-groups-of-farmland) |
 ## Topological Sort
 |  |
 | ------- |
