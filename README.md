@@ -134,6 +134,7 @@
 | [1463-cherry-pickup-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1463-cherry-pickup-ii) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -529,6 +530,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1971-find-if-path-exists-in-graph) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Matrix
 |  |
 | ------- |
@@ -549,6 +551,7 @@
 | [0207-course-schedule](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0802-find-eventual-safe-states) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
@@ -582,10 +585,12 @@
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1631-path-with-minimum-effort) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Shortest Path
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Brainteaser
 |  |
 | ------- |
