@@ -1,43 +1,52 @@
 class Solution {
+
+    public int findUPar(int node, int parent[]) {
+        if(node == parent[node]) return node;
+
+        return parent[node] = findUPar(parent[node], parent);
+    }
+
+    public void unionBySize(int u, int v, int parent[], int size[]) {
+        int ulp_u = findUPar(u, parent);
+        int ulp_v = findUPar(v, parent);
+
+        if(ulp_u == ulp_v) return;
+
+        if(size[ulp_u] < size[ulp_v]) {
+            parent[ulp_u] = ulp_v;
+            size[ulp_v] += size[ulp_u];
+        }
+        else {
+            parent[ulp_v] = ulp_u;
+            size[ulp_u] += size[ulp_v];
+        }
+    }
+
     public int makeConnected(int n, int[][] edges) {
         int ne = edges.length;
 
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
-        for(int i=0; i<n; i++){
-            adj.add(new ArrayList<>());
+        if(ne < n-1) return -1;
+
+        int parent[] = new int[n];
+        int size[] = new int[n];
+
+        for(int i=0; i<n; i++) {
+            parent[i] = i;
+            size[i] = 1;
         }
 
-        for(int i=0; i<ne; i++){
+        for(int i=0; i<ne; i++) {
             int u = edges[i][0];
             int v = edges[i][1];
-            adj.get(u).add(v);
-            adj.get(v).add(u);
+
+            unionBySize(u, v, parent, size);
         }
 
-        boolean vis[] = new boolean[n];
-        Queue<Integer> q = new LinkedList<>();
         int nc = 0;
 
-        for(int i=0; i<n; i++){
-            if(!vis[i]){
-                q.add(i);
-                vis[i] = true;
-                nc++;
-
-                while(!q.isEmpty()) {
-                    int node = q.poll();
-
-                    for(int it : adj.get(node)) {
-                        if(!vis[it]) {
-                            vis[it] = true;
-                            q.add(it);
-                        }
-                    }
-                }
-            }
+        for(int i=0; i<n; i++) {
+            if(parent[i] == i) nc++;
         }
-
-        if(ne < n-1) return -1;
 
         return nc-1;
     }
