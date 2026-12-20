@@ -59,6 +59,7 @@
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -247,6 +248,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Bracket Sequences
 |  |
@@ -404,6 +406,7 @@
 | [0402-remove-k-digits](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2104-sum-of-subarray-ranges) |
 ## Ternary Search
 |  |
 | ------- |
