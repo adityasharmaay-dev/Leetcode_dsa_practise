@@ -201,6 +201,7 @@
 | [0029-divide-two-integers](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0029-divide-two-integers) |
 | [0070-climbing-stairs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0368-largest-divisible-subset) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -606,6 +607,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
