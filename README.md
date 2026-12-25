@@ -207,6 +207,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0672-bulb-switcher-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -383,6 +384,7 @@
 | [0538-convert-bst-to-greater-tree](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0538-convert-bst-to-greater-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -470,6 +472,7 @@
 | [0322-coin-change](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -513,6 +516,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0029-divide-two-integers) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0672-bulb-switcher-ii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0672-bulb-switcher-ii) |
 ## Memoization
 |  |
 | ------- |
