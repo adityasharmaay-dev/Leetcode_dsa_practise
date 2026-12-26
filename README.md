@@ -66,6 +66,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -194,6 +195,7 @@
 | [1048-longest-string-chain](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1048-longest-string-chain) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3842-toggle-light-bulbs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -276,6 +278,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
@@ -578,6 +581,7 @@
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3842-toggle-light-bulbs) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
