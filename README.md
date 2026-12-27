@@ -177,6 +177,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3894-traffic-signal-color) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -213,6 +214,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -582,6 +584,7 @@
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3894-traffic-signal-color) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
