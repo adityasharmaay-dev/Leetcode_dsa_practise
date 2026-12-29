@@ -176,6 +176,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3894-traffic-signal-color) |
 ## Longest Common Subsequence
@@ -196,6 +197,7 @@
 | [1048-longest-string-chain](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1048-longest-string-chain) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
@@ -231,6 +233,7 @@
 | [0860-lemonade-change](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Recursion
 |  |
@@ -280,11 +283,13 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
 | [0274-h-index](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/0274-h-index) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adityasharmaay-dev/Leetcode_dsa_practise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
